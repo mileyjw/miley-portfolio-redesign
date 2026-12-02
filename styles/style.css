@@ -440,3 +440,11 @@ h2 { color: var(--rose-dark); font-weight: 500; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Use the type pairing from the mood board */
+body, .navbar .navbar-brand, .dropdown-item, .btn, .footer-link, .scroll-card:not(.no-view):hover::after {
+  font-family: "Raleway", Arial, sans-serif;
+}
+.hero-section h1, h1, h2, h3, h4, h5, h6, .card-body h2, #about h2, .footer h5 {
+  font-family: "Yrsa", Georgia, serif;
+}
