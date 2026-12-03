@@ -43,3 +43,6 @@ p{margin:0 0 14px}.lead{max-width:650px;font:1.2rem/1.5 "Yrsa",Georgia,serif}
 .file-card[data-card="1"]{top:68px;transform:rotate(-8deg) translate(-42px,16px)}
 .file-card[data-card="2"]{top:44px;transform:rotate(5deg) translate(34px,7px)}
 .file-card[data-card="3"]{top:22px;transform:rotate(-1deg)}
+
+.project-list.file-stack:not(.is-spread){cursor:grab;user-select:none;-webkit-user-select:none}
+.project-list.file-stack:not(.is-spread):active{cursor:grabbing}
