@@ -38,3 +38,8 @@ p{margin:0 0 14px}.lead{max-width:650px;font:1.2rem/1.5 "Yrsa",Georgia,serif}
 .file-stack.is-spread .file-card[data-card="1"]{left:1%}.file-stack.is-spread .file-card[data-card="2"]{left:34.5%}.file-stack.is-spread .file-card[data-card="3"]{left:68%}
 .file-stack.is-spread .file-card:hover{top:28px;box-shadow:0 20px 36px rgba(37,38,36,.2)}
 @media(max-width:620px){.file-stack-track{height:390px}.file-card{left:calc(50% - 150px);width:min(300px,84%)}.file-card img,.file-card .image-placeholder{height:190px}.file-stack.is-spread .file-stack-track{width:960px}.file-stack.is-spread .file-card{width:31%}}
+
+/* Show the layered edges while the files are stacked */
+.file-card[data-card="1"]{top:68px;transform:rotate(-8deg) translate(-42px,16px)}
+.file-card[data-card="2"]{top:44px;transform:rotate(5deg) translate(34px,7px)}
+.file-card[data-card="3"]{top:22px;transform:rotate(-1deg)}
