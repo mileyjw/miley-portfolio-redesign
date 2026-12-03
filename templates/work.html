@@ -13,15 +13,17 @@
 <main>
 <section class="page-intro" aria-labelledby="page-title"><p class="kicker">Portfolio section</p><h1 id="page-title">My work</h1><p class="lead">[A sentence introducing my projects and creative process.]</p></section>
 <section class="outline-section" aria-labelledby="graphic-title"><p class="kicker">Category one</p><h2 id="graphic-title">Graphic design</h2>
-<p class="placeholder-copy">Scroll sideways to view each project →</p>
-<div class="project-list horizontal-gallery" aria-label="Graphic design project slides" tabindex="0">
-<article class="project-item"><img src="../images/Screenshot 2026-02-09 at 11.00.12 AM.png" alt="Example track meet graphic"><h3>[Project title]</h3><p class="placeholder-copy">[Project description or goal.]</p></article>
-<article class="project-item"><div class="image-placeholder">Optional project image</div><h3>[Project title]</h3><p class="placeholder-copy">[Project description or goal.]</p></article>
-<article class="project-item"><div class="image-placeholder">Optional project image</div><h3>[Project title]</h3><p class="placeholder-copy">[Project description or goal.]</p></article>
-</div></section>
+<div class="file-stack-controls"><button class="spread-toggle" type="button" aria-controls="work-files" aria-expanded="false">Spread the files →</button><span class="placeholder-copy">Swipe to fan them out</span></div>
+<div class="project-list file-stack" id="work-files" aria-label="Graphic design project files">
+<div class="file-stack-track">
+<article class="project-item file-card" data-card="1"><span class="file-tab">TRACK &amp; FIELD</span><img src="../images/Screenshot 2026-02-09 at 11.00.12 AM.png" alt="Example track meet graphic"><h3>[Project title]</h3><p class="placeholder-copy">[Project description or goal.]</p></article>
+<article class="project-item file-card" data-card="2"><span class="file-tab">GRAPHIC DESIGN</span><div class="image-placeholder">Optional project image</div><h3>[Project title]</h3><p class="placeholder-copy">[Project description or goal.]</p></article>
+<article class="project-item file-card" data-card="3"><span class="file-tab">GRAPHIC DESIGN</span><div class="image-placeholder">Optional project image</div><h3>[Project title]</h3><p class="placeholder-copy">[Project description or goal.]</p></article>
+</div></div></section>
 <section class="outline-section" aria-labelledby="other-title"><p class="kicker">Other categories</p><h2 id="other-title">More projects</h2><div class="outline-grid">
 <article class="outline-box"><h3>Strategic communication</h3><p class="placeholder-copy">[Project or campaign summary.]</p></article>
 <article class="outline-box"><h3>Web design</h3><p class="placeholder-copy">[Website project summary.]</p></article>
 </div></section>
 </main><footer class="site-footer"><p><a href="about-contact.html#contact">Contact me</a></p></footer>
+<script src="../scripts/file-stack.js" defer></script>
 </body></html>
