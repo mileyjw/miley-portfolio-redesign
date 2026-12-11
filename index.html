@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<meta name="description" content="Aspiring digital creator that loves to design, edit, and create! Attending University in St. Paul, MN">
 
-	<head>		
+
+	<head>
+    <meta name="description" content="Aspiring digital creator that loves to design, edit, and create! Attending University in St. Paul, MN">		
 		
 		<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&family=Bodoni+Moda:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,wght@0,300;0,700;1,300&family=DM+Serif+Display:ital@0;1&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Raleway:wght@400;500;600;700&family=Yrsa:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 
@@ -31,35 +32,32 @@
 
 	
 	<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 		<!-- animatioin -->
 		<canvas id="bg-canvas"></canvas>
 		<!-- animatioin -->
 
 		<!-- Navigation -->
 
-		<nav class="navbar navbar-expand-md fixed-top">
-			<div class="container-fluid">
-				
-				<a class="navbar-brand" href="#">MW</a>
-				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-					<span class="navbar-toggler-icon"></span>
-				</button>
+		<nav class="navbar navbar-expand-md fixed-top" aria-label="Primary navigation">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#hero">MW</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="navbar-brand" href="#hero">HOME</a></li>
+        <li class="nav-item"><a class="navbar-brand" href="#about">ABOUT</a></li>
+        <li class="nav-item"><a class="navbar-brand" href="#work">WORK</a></li>
+        <li class="nav-item"><a class="navbar-brand" href="#archive">ARCHIVE</a></li>
+        <li class="nav-item"><a class="navbar-brand" href="#contact">CONTACT</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
-				<div class="collapse navbar-collapse" id="navbarText">
-					<ul class="navbar-nav">
-					
-
-						<li class="nav-item">
-							<a class="navbar-brand" href="#about">ABOUT</a>
-						</li>
-						<li class="nav-item"><a class="navbar-brand" href="#archive">WORK</a></li><li class="nav-item"><a class="navbar-brand" href="#contact">CONTACT</a></li>
-								<li><a class="dropdown-item" href="#archive">Archive</a></li>
-							</ul>
-						</li>
-					</ul>
-				</div>
-			</div>
-		</nav>
+<main id="main-content">
 
 		<!-- Hero Section -->
 <section id="hero" class="hero-section">
@@ -76,77 +74,113 @@
   </div>
 </section>
 
-<section id="archive" class="project-section archive-section">
+<section id="work" class="work-overview" aria-labelledby="work-title">
+  <div class="container-fluid">
+    <header class="project-section-heading">
+      <p class="eyebrow">EXPLORE</p>
+      <h2 id="work-title">Find a project</h2>
+      <p>Browse the archive by the kind of work you’d like to see.</p>
+    </header>
+    <nav class="secondary-category-nav" aria-label="Secondary navigation: work categories">
+      <ul>
+        <li><a href="#graphic-design"><span>01</span>Graphic design</a></li>
+        <li><a href="#product-design"><span>02</span>Product design</a></li>
+        <li><a href="#strategic-communication"><span>03</span>Strategic communication</a></li>
+        <li><a href="#web-design"><span>04</span>Web design</a></li>
+      </ul>
+    </nav>
+    <p class="archive-jump"><a href="#archive">Browse all project files ↓</a></p>
+  </div>
+</section>
+
+
+
+<section id="archive" class="project-section archive-section" aria-labelledby="archive-title">
   <div class="container-fluid">
     <header class="project-section-heading">
       <p class="eyebrow">THE ARCHIVE</p>
-      <h2>Project files</h2>
+      <h2 id="archive-title">Project files</h2>
       <p>A collection of ideas, graphics, and stories I’ve loved making.</p>
     </header>
-
+  <section class="archive-category" id="graphic-design" aria-labelledby="graphic-design-title">
+    <header class="archive-category-heading">
+      <p class="eyebrow">01 · GRAPHIC DESIGN</p>
+      <h3 id="graphic-design-title">Graphic design</h3>
+      <p>Sports graphics, schedules, and visual identity work.</p>
+    </header>
     <div class="folder-grid">
       <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projOneDetails" aria-label="Open Track Meet Day Announcement Graphic">
-        <span class="folder-tab">GRAPHIC DESIGN</span>
-        <span class="folder-paper"><img src="images/Screenshot 2026-02-09 at 11.00.12 AM.png" alt="Track meet announcement graphic"><span class="folder-caption"><span>Track meet</span><span class="folder-number">01</span></span></span>
-      </button>
+              <span class="folder-tab">GRAPHIC DESIGN</span>
+              <span class="folder-paper"><img src="images/Screenshot 2026-02-09 at 11.00.12 AM.png" alt="Track meet announcement graphic"><span class="folder-caption"><span>Track meet</span><span class="folder-number">01</span></span></span>
+            </button>
       <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projTwoDetails" aria-label="Open Basketball Game Day Announcement Graphic">
-        <span class="folder-tab">GRAPHIC DESIGN</span>
-        <span class="folder-paper"><img src="images/Screenshot 2026-02-09 at 10.59.36 AM.png" alt="Basketball game day announcement graphic"><span class="folder-caption"><span>Game day</span><span class="folder-number">02</span></span></span>
-      </button>
+              <span class="folder-tab">GRAPHIC DESIGN</span>
+              <span class="folder-paper"><img src="images/Screenshot 2026-02-09 at 10.59.36 AM.png" alt="Basketball game day announcement graphic"><span class="folder-caption"><span>Game day</span><span class="folder-number">02</span></span></span>
+            </button>
       <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projThreeDetails" aria-label="Open Senior Night Game Announcement Graphic">
-        <span class="folder-tab">GRAPHIC DESIGN</span>
-        <span class="folder-paper"><img src="images/IMG_1046.jpg" alt="Senior night game announcement graphic"><span class="folder-caption"><span>Senior night</span><span class="folder-number">03</span></span></span>
-      </button>
+              <span class="folder-tab">GRAPHIC DESIGN</span>
+              <span class="folder-paper"><img src="images/IMG_1046.jpg" alt="Senior night game announcement graphic"><span class="folder-caption"><span>Senior night</span><span class="folder-number">03</span></span></span>
+            </button>
       <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projFourDetails" aria-label="Open Basketball Game Day Announcement Graphic">
-        <span class="folder-tab">GRAPHIC DESIGN</span>
-        <span class="folder-paper"><img src="images/IMG_1048.jpg" alt="Basketball game day announcement graphic"><span class="folder-caption"><span>Game day</span><span class="folder-number">04</span></span></span>
-      </button>
+              <span class="folder-tab">GRAPHIC DESIGN</span>
+              <span class="folder-paper"><img src="images/IMG_1048.jpg" alt="Basketball game day announcement graphic"><span class="folder-caption"><span>Game day</span><span class="folder-number">04</span></span></span>
+            </button>
       <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projFiveDetails" aria-label="Open Basketball Game Day Announcement Graphic">
-        <span class="folder-tab">GRAPHIC DESIGN</span>
-        <span class="folder-paper"><img src="images/IMG_1047.jpg" alt="Basketball game day announcement graphic"><span class="folder-caption"><span>Game day</span><span class="folder-number">05</span></span></span>
-      </button>
+              <span class="folder-tab">GRAPHIC DESIGN</span>
+              <span class="folder-paper"><img src="images/IMG_1047.jpg" alt="Basketball game day announcement graphic"><span class="folder-caption"><span>Game day</span><span class="folder-number">05</span></span></span>
+            </button>
       <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projSixDetails" aria-label="Open Basketball Honorable Mention Graphic">
-        <span class="folder-tab">GRAPHIC DESIGN</span>
-        <span class="folder-paper"><img src="images/IMG_1044.jpg" alt="Basketball player feature graphic"><span class="folder-caption"><span>Player feature</span><span class="folder-number">06</span></span></span>
-      </button>
+              <span class="folder-tab">GRAPHIC DESIGN</span>
+              <span class="folder-paper"><img src="images/IMG_1044.jpg" alt="Basketball player feature graphic"><span class="folder-caption"><span>Player feature</span><span class="folder-number">06</span></span></span>
+            </button>
       <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projSevenDetails" aria-label="Open Basketball Honorable Mention Graphic">
-        <span class="folder-tab">GRAPHIC DESIGN</span>
-        <span class="folder-paper"><img src="images/IMG_1043.jpg" alt="Basketball player feature graphic"><span class="folder-caption"><span>Player feature</span><span class="folder-number">07</span></span></span>
-      </button>
-      <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projEightDetails" aria-label="Open Product Design project">
-        <span class="folder-tab">PRODUCT DESIGN</span>
-        <span class="folder-paper"><img src="images/Screenshot 2026-02-02 at 6.58.26 PM.png" alt="Product design project"><span class="folder-caption"><span>Product design</span><span class="folder-number">08</span></span></span>
-      </button>
+              <span class="folder-tab">GRAPHIC DESIGN</span>
+              <span class="folder-paper"><img src="images/IMG_1043.jpg" alt="Basketball player feature graphic"><span class="folder-caption"><span>Player feature</span><span class="folder-number">07</span></span></span>
+            </button>
       <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projNineDetails" aria-label="Open Softball Schedule Graphic">
-        <span class="folder-tab">GRAPHIC DESIGN</span>
-        <span class="folder-paper"><img src="images/Screenshot 2026-05-07 at 8.52.53 AM.png" alt="Softball schedule graphic"><span class="folder-caption"><span>Softball schedule</span><span class="folder-number">09</span></span></span>
-      </button>
+              <span class="folder-tab">GRAPHIC DESIGN</span>
+              <span class="folder-paper"><img src="images/Screenshot 2026-05-07 at 8.52.53 AM.png" alt="Softball schedule graphic"><span class="folder-caption"><span>Softball schedule</span><span class="folder-number">09</span></span></span>
+            </button>
       <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projTenDetails" aria-label="Open Games and Puzzles branding project">
-        <span class="folder-tab">BRANDING</span>
-        <span class="folder-paper"><img src="images/Screenshot 2026-05-06 at 11.52.55 AM.png" alt="Games and Puzzles branding project"><span class="folder-caption"><span>Games &amp; puzzles</span><span class="folder-number">10</span></span></span>
-      </button>
-      <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projElevenDetails" aria-label="Open Snap Fitness strategy project">
-        <span class="folder-tab">STRATEGIC COMMS</span>
-        <span class="folder-paper"><img src="images/Screenshot 2026-05-01 at 1.01.13 AM.png" alt="Snap Fitness strategy presentation"><span class="folder-caption"><span>Snap Fitness</span><span class="folder-number">11</span></span></span>
-      </button>
+              <span class="folder-tab">BRANDING</span>
+              <span class="folder-paper"><img src="images/Screenshot 2026-05-06 at 11.52.55 AM.png" alt="Games and Puzzles branding project"><span class="folder-caption"><span>Games &amp; puzzles</span><span class="folder-number">10</span></span></span>
+            </button>
     </div>
-
-    <article class="media-story">
-      <p class="eyebrow">A LITTLE BACKSTORY</p>
-      <h2>My start in media</h2>
-      <p>I wanted to share some of the past work I have done and why it has given me so much joy!</p>
-      <p>I have loved graphic design for a long time, but my actual start point of creating work was in high school.</p>
-      <p>My last semester of my senior year was the first time in school history that we got to have a graphic design class.</p>
-      <p>That year I took initiative and started to create graphics for our sports teams...</p>
-      <p>Before that, two things had stopped me from creating graphics in the past:</p>
-      <ul>
-        <li>I didn't have the time to go to all the sporting events and take photos.</li>
-        <li>My high school self did not want to be the "weirdo" taking unauthorized photos of my peers.</li>
-      </ul>
-      <p>So, yearbook class gave me the authority and inspiration to start...</p>
-      <p>Reflecting back has made me realize how significant this experience was for me.</p>
-      <a href="https://substack.com/@mileywichman" target="_blank" rel="noopener noreferrer" class="btn">Read more on Substack</a>
-    </article>
+  </section>
+  <section class="archive-category" id="product-design" aria-labelledby="product-design-title">
+    <header class="archive-category-heading">
+      <p class="eyebrow">02 · PRODUCT DESIGN</p>
+      <h3 id="product-design-title">Product design</h3>
+      <p>A product concept created in Adobe Illustrator and presented as a mockup.</p>
+    </header>
+    <div class="folder-grid">
+      <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projEightDetails" aria-label="Open Product Design project">
+              <span class="folder-tab">PRODUCT DESIGN</span>
+              <span class="folder-paper"><img src="images/Screenshot 2026-02-02 at 6.58.26 PM.png" alt="Product design project"><span class="folder-caption"><span>Product design</span><span class="folder-number">08</span></span></span>
+            </button>
+    </div>
+  </section>
+  <section class="archive-category" id="strategic-communication" aria-labelledby="strategic-communication-title">
+    <header class="archive-category-heading">
+      <p class="eyebrow">03 · STRATEGIC COMMUNICATION</p>
+      <h3 id="strategic-communication-title">Strategic communication</h3>
+      <p>A client strategy project focused on social media and audience growth.</p>
+    </header>
+    <div class="folder-grid">
+      <button class="project-folder" type="button" data-bs-toggle="modal" data-bs-target="#projElevenDetails" aria-label="Open Snap Fitness strategy project">
+              <span class="folder-tab">STRATEGIC COMMS</span>
+              <span class="folder-paper"><img src="images/Screenshot 2026-05-01 at 1.01.13 AM.png" alt="Snap Fitness strategy presentation"><span class="folder-caption"><span>Snap Fitness</span><span class="folder-number">11</span></span></span>
+            </button>
+    </div>
+  </section>
+  <section class="archive-category" id="web-design" aria-labelledby="web-design-title">
+    <header class="archive-category-heading">
+      <p class="eyebrow">04 · WEB DESIGN</p>
+      <h3 id="web-design-title">Portfolio website</h3>
+      <p>This portfolio brings my creative work together in a folder inspired archive. The layout and colors follow my mood board, while the navigation organizes work by category.</p>
+      <a class="btn" href="#hero">View the portfolio home</a>
+    </header>
+  </section>
   </div>
 </section>
 
@@ -366,23 +400,23 @@
       <div class="scroll-track">
         <div class="scroll-card no-view">
 
-          <img src="images/senior grass.JPG"  style="cursor:pointer"/>
+          <img src="images/senior grass.JPG"  style="cursor:pointer" alt="Personal photo from senior year"/>
         </div>
 
 		<div class="scroll-card no-view">
-          <img src="images/IMG_9734_VSCO.JPG" style="cursor:pointer"/>
+          <img src="images/IMG_9734_VSCO.JPG" style="cursor:pointer" alt="Personal photo of Miley"/>
         </div>
 
         <div class="scroll-card no-view">
-          <img src="images/softball.JPG"  style="cursor:pointer"/>
+          <img src="images/softball.JPG"  style="cursor:pointer" alt="Softball photo"/>
         </div>
 
 		<div class="scroll-card no-view">
-          <img src="images/headshot.JPG"  style="cursor:pointer"/>
+          <img src="images/headshot.JPG"  style="cursor:pointer" alt="Portrait of Miley"/>
         </div>
 
 		<div class="scroll-card no-view">
-          <img src="images/goat.JPG"  style="cursor:pointer"/>
+          <img src="images/goat.JPG"  style="cursor:pointer" alt="Personal photo with a goat"/>
         </div>
         
       </div>
@@ -396,13 +430,31 @@
       <a href="https://publuu.com/flip-book/1099450/2450207" class="btn">View Resume</a>
     </div>
 
+  
+
+        <article class="media-story">
+      <p class="eyebrow">A LITTLE BACKSTORY</p>
+      <h2>My start in media</h2>
+      <p>I wanted to share some of the past work I have done and why it has given me so much joy!</p>
+      <p>I have loved graphic design for a long time, but my actual start point of creating work was in high school.</p>
+      <p>My last semester of my senior year was the first time in school history that we got to have a graphic design class.</p>
+      <p>That year I took initiative and started to create graphics for our sports teams...</p>
+      <p>Before that, two things had stopped me from creating graphics in the past:</p>
+      <ul>
+        <li>I didn't have the time to go to all the sporting events and take photos.</li>
+        <li>My high school self did not want to be the "weirdo" taking unauthorized photos of my peers.</li>
+      </ul>
+      <p>So, yearbook class gave me the authority and inspiration to start...</p>
+      <p>Reflecting back has made me realize how significant this experience was for me.</p>
+      <a href="https://substack.com/@mileywichman" target="_blank" rel="noopener noreferrer" class="btn">Read more on Substack</a>
+    </article>
   </div>
 </section>
 
 
 
 <!-- Project Eight detail pop-up -->
-		<div class="modal fade" id="projEightDetails" tabindex="-1" aria-labelledby="projSevenLabel" aria-hidden="true">
+		<div class="modal fade" id="projEightDetails" tabindex="-1" aria-labelledby="projEightLabel" aria-hidden="true">
 			<div class="modal-dialog modal-fullscreen">
 				<div class="modal-content">
 					<div class="modal-header">
@@ -485,7 +537,7 @@
 								</div>
 	
 							<div class="col-6">
-            <img src="images/Screenshot 2026-05-06 at 11.54.38 AM.png" class="img-fluid">
+            <img src="images/Screenshot 2026-05-06 at 11.54.38 AM.png" class="img-fluid" alt="Games and Puzzles shelf signage design">
         </div>
     </div>
 </div>
@@ -544,7 +596,9 @@
 		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 		<script src="js/main.js"></script>
 
-		<footer id="contact" class="footer mt-5">
+		</main>
+
+<footer id="contact" class="footer mt-5">
   		<div class="container text-center py-4">
 
     	<h5 class="mb-3">MW</h5>
