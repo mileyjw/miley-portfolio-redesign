@@ -944,3 +944,20 @@ body {
 @media (max-width: 520px) {
   .secondary-category-nav ul { grid-template-columns: none; }
 }
+
+
+/* Keep category links visibly button-shaped; shift color on hover */
+.secondary-category-nav a {
+  padding: 16px 22px;
+  border: 1px solid var(--forest);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--forest) !important;
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+}
+.secondary-category-nav a:hover,
+.secondary-category-nav a:focus-visible {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: var(--paper) !important;
+}
